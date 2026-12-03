@@ -12,7 +12,7 @@
 2. Open your **Downloads** folder, right-click the zip and choose **Extract All…**, then **Extract**.
 3. In the new folder, double-click **`LumenStage-Presentation-Setup-<version>.exe`**.
 4. If Windows says *"Windows protected your PC"*, click **More info → Run anyway** (the app is safe; it just isn't code-signed yet).
-5. Open **LumenStage Presentation** from your desktop. Everything is already there: songs, the Malayalam Worship service, announcements, themes, backgrounds and videos.
+5. Open **LumenStage Presentation** from your desktop. Everything is already there: songs, the Malayalam Worship and English services, announcements, themes, backgrounds and videos.
 6. Open **How to use LumenStage.html** from the same folder for a quick tour.
 
 **Updates are automatic:** when a new version is out, LumenStage shows what changed and an **Update now** button. During a service it waits and installs when you close the app.
@@ -21,8 +21,8 @@
 
 - Thousands of Malayalam worship songs, ready to use
 - Malayalam and English Bibles: every verse in Malayalam with English underneath, even without internet
-- The Malayalam Worship service with welcome, announcement, offering and blessing slides
-- 19 themes, plus moving skies, clouds, welcome and announcement pictures
+- The Malayalam Worship service and the English Service, with announcement, sermon, offering and blessing slides
+- 20 themes, plus moving skies, clouds, welcome and announcement pictures
 - Audience screen, stage display and livestream, on as many screens as you have
 - Phone remote on the same Wi-Fi (PIN protected): next and previous slide, songs, messages and timer
 
