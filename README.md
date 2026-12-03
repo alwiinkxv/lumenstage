@@ -14,7 +14,7 @@ Designed by **Alwyn Abraham George**.
 
 **Updates are automatic:** when a new version is out, LumenStage shows what changed and an **Update now** button. During a service it waits and installs when you close the app.
 
-**Sample backgrounds and pictures (optional):** download `LumenStage-Sample-Media.zip` from the same page and unzip it into `Documents\LumenStage\media`.
+**Sample backgrounds and pictures (optional):** download [LumenStage-Sample-Media.zip](https://github.com/alwiinkxv/lumenstage/releases/download/v1.5.7/LumenStage-Sample-Media.zip) (870 MB) and unzip it into `Documents\LumenStage\media`.
 
 ## What you get
 
