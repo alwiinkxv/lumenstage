@@ -8,7 +8,7 @@
 
 ## How to download and install
 
-1. Open the **[download page](https://github.com/alwiinkxv/lumenstage/releases/latest)** and, under *Assets*, click **`LumenStage-Presentation-<version>.zip`**.
+1. Open the **[download page](https://github.com/alwiinkxv/lumenstage/releases/latest)** and, under *Assets*, click **`LumenStage-Presentation-<version>.zip`**. Not *Source code (zip)*: GitHub adds that by itself and it has no app inside.
 2. Open your **Downloads** folder, right-click the zip and choose **Extract All…**, then **Extract**.
 3. In the new folder, double-click **`LumenStage-Presentation-Setup-<version>.exe`**.
 4. If Windows says *"Windows protected your PC"*, click **More info → Run anyway** (the app is safe; it just isn't code-signed yet).
