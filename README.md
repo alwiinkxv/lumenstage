@@ -1,6 +1,6 @@
 # LumenStage Presentation
 
-Free worship presentation software for Windows — songs, Bible verses, announcements and pictures on any number of screens, with a stage display, a livestream output and a phone remote. Made for Malayalam services: Malayalam with English under it, and an English KJV Bible included (works offline).
+Free worship presentation software for Windows — songs, Bible verses, announcements and pictures on any number of screens, with a stage display, a livestream output and a phone remote. Made for Malayalam services: Malayalam with English under it, with Malayalam and English KJV Bibles included (work offline).
 
 Designed by **Alwyn Abraham George**.
 
@@ -14,12 +14,13 @@ Designed by **Alwyn Abraham George**.
 
 **Updates are automatic:** when a new version is out, LumenStage shows what changed and an **Update now** button. During a service it waits and installs when you close the app.
 
-**Sample backgrounds and pictures (optional):** download [LumenStage-Sample-Media.zip](https://github.com/alwiinkxv/lumenstage/releases/download/v1.5.7/LumenStage-Sample-Media.zip) (870 MB) and unzip it into `Documents\LumenStage\media`.
+**Backgrounds and videos:** they download by themselves the first time LumenStage opens (870 MB; keep the internet on for a few minutes).
 
 ## What you get
 
 - A starter service, **Malayalam Worship**: Pre-service, Worship Songs, Scripture, Ending screens
-- Bible verses in Malayalam with English under them; English KJV included
+- Thousands of Malayalam worship songs and 19 themes, ready to use
+- Bible verses in Malayalam with English under them; Malayalam and English KJV Bibles included (work offline)
 - Any number of screens (audience, stage display, livestream); choose which display shows what
 - Picture slides that loop, video backgrounds, text that always fits
 - Phone remote on the same Wi-Fi (PIN protected)
