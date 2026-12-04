@@ -25,6 +25,8 @@
 - 20 themes, plus moving skies, clouds, welcome and announcement pictures
 - Audience screen, stage display and livestream, on as many screens as you have
 - Phone remote on the same Wi-Fi (PIN protected): next and previous slide, songs, messages and timer
+- Verse catcher: it hears the preacher and brings up each Bible verse that is read out, in English and Malayalam
+- Lyrics on the singers' phones (scan a QR code), with chords for the keys player
 
 Your songs and services are saved in `Documents\LumenStage`. Please use only song lyrics you are licensed to show (for example with a CCLI licence).
 
