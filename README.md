@@ -8,7 +8,7 @@
 
 ## How to download and install
 
-1. Open the **[download page](https://github.com/alwiinkxv/lumenstage/releases/latest)** and, under *Assets*, click **`LumenStage-Presentation-<version>.zip`** (about 1 GB: it has all the backgrounds and videos inside). Not *Source code (zip)*: GitHub adds that by itself and it has no app inside.
+1. Open the **[download page](https://github.com/alwiinkxv/lumenstage/releases/latest)** and, under *Assets*, click **`LumenStage-Presentation-<version>.zip`** (about 175 MB: it has all the backgrounds and videos inside). Not *Source code (zip)*: GitHub adds that by itself and it has no app inside.
 2. Open your **Downloads** folder, right-click the zip and choose **Extract All…**, then **Extract**.
 3. In the new folder, double-click **`LumenStage-Presentation-Setup-<version>.exe`**.
 4. If Windows says *"Windows protected your PC"*, click **More info → Run anyway** (the app is safe; it just isn't code-signed yet).
@@ -22,7 +22,7 @@
 - Thousands of Malayalam worship songs, ready to use
 - Malayalam and English Bibles: every verse in Malayalam with English underneath, even without internet
 - The Malayalam Worship service and the English Service, with announcement, sermon, offering and blessing slides
-- 20 themes, plus moving skies, clouds, welcome and announcement pictures
+- 21 themes (Lyrics Bars too), plus moving clouds, welcome and announcement pictures
 - Audience screen, stage display and livestream, on as many screens as you have
 - Phone remote on the same Wi-Fi (PIN protected): next and previous slide, songs, messages and timer
 - Verse catcher: it hears the preacher and brings up each Bible verse that is read out, in English and Malayalam
