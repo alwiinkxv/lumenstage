@@ -22,7 +22,7 @@
 - Thousands of Malayalam worship songs, ready to use
 - Malayalam and English Bibles: every verse in Malayalam with English underneath, even without internet
 - The Malayalam Worship service and the English Service, with announcement, sermon, offering and blessing slides
-- 21 themes (Lyrics Bars too), plus moving clouds, welcome and announcement pictures
+- 21 layouts (Lyrics Bars too), your own layouts and fonts, plus moving clouds, welcome and announcement pictures
 - Audience screen, stage display and livestream, on as many screens as you have
 - Phone remote on the same Wi-Fi (PIN protected): next and previous slide, songs, messages and timer
 - Verse catcher: it hears the preacher and brings up each Bible verse that is read out, in English and Malayalam
