@@ -4,7 +4,9 @@
 
 Made by **Alwyn Abraham George** · 🌐 **https://alwiinkxv.github.io/lumenstage/**
 
-![LumenStage Presentation](screenshot.png)
+![A Malayalam song on the church screen](img/song-on-screen.jpg)
+
+![The LumenStage window](img/app.jpg)
 
 ## ⬇️ Download
 
@@ -19,7 +21,7 @@ Everything is on the **[download page](https://github.com/alwiinkxv/lumenstage/r
 
 - 🎵 **Thousands of Malayalam worship songs**, ready to use
 - 📖 **Malayalam + English Bible**, side by side, even offline
-- 🎤 **Verse catcher**: hears the preacher and shows each verse read out (say *"next verse"* to move on)
+- 🎤 **Verse catcher**: hears the preacher and shows each verse read out, in English and Malayalam (say *"next verse"* to move on)
 - 🖥️ **Audience, stage display and livestream** on as many screens as you have
 - 📱 **Phone remote** and **lyrics on the singers' phones**, with chords
 - 🎨 **Your own layouts, fonts and backgrounds**, plus a slide editor and new backgrounds built in
