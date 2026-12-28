@@ -20,7 +20,7 @@ Everything is on the **[download page](https://github.com/alwiinkxv/lumenstage/r
 ## ✨ Highlights
 
 - 🎵 **Thousands of Malayalam worship songs**, ready to use
-- 📖 **Malayalam + English Bible**, side by side, even offline
+- 📖 **Malayalam + English Bible**, side by side: the **NIV** built in (online), the KJV even offline
 - 🎤 **Verse catcher**: hears the preacher and shows each verse read out, in English and Malayalam (say *"next verse"* to move on)
 - 🖥️ **Audience, stage display and livestream** on as many screens as you have
 - 📱 **Phone remote** and **lyrics on the singers' phones**, with chords
