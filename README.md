@@ -4,7 +4,7 @@
 
 **I made Abiel to make church lyrics simple.** Putting songs and Bible verses on the screen shouldn't need training or expensive software, so this is free, works in Malayalam and English, and is ready the moment you install it.
 
-Made by **Alwyn Abraham George** · 🌐 **https://alwiinkxv.github.io/abiel/**
+Made by **Alwyn Abraham George** · 🌐 **https://abiel-presentation.netlify.app** (also https://alwiinkxv.github.io/abiel/)
 
 ![A Malayalam song on the church screen](img/song-on-screen.jpg)
 
