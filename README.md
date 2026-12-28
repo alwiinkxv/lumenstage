@@ -28,3 +28,7 @@ Everything is on the **[download page](https://github.com/alwiinkxv/lumenstage/r
 
 Please show only lyrics you are licensed to use (for example with a CCLI licence).
 Malayalam Bible: Sathyavedapusthakam 1910, © The Free Bible Foundation, CC BY-SA 4.0.
+
+<br><br>
+
+<sub>A&amp;A Designs</sub>
