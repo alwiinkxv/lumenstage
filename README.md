@@ -1,4 +1,6 @@
-# LumenStage Presentation
+# Abiel Presentation
+
+*Formerly LumenStage. Same app, same download link, new name.*
 
 **I made Abiel to make church lyrics simple.** Putting songs and Bible verses on the screen shouldn't need training or expensive software, so this is free, works in Malayalam and English, and is ready the moment you install it.
 
