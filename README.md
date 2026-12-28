@@ -8,7 +8,12 @@ Made by **Alwyn Abraham George** · 🌐 **https://alwiinkxv.github.io/lumenstag
 
 ## ⬇️ Download
 
-**[Get the latest version](https://github.com/alwiinkxv/lumenstage/releases/latest)** → download the `.zip`, extract it, run the Setup. If Windows says *"protected your PC"*, click **More info → Run anyway**. Updates install themselves.
+Everything is on the **[download page](https://github.com/alwiinkxv/lumenstage/releases/latest)**:
+
+| | Download | Install |
+|---|---|---|
+| 🪟 **Windows** | `LumenStage-Presentation-<version>.zip` | Extract it, run the Setup. If Windows warns: **More info → Run anyway**. Updates install themselves. |
+| 🍎 **Mac** (Apple chip and Intel) | `LumenStage-Presentation-<version>-mac.dmg` | Open it, drag the app into **Applications**. First time: right-click the app → **Open** (newer Macs: **System Settings → Privacy & Security → Open Anyway**). macOS 13 or newer. |
 
 ## ✨ Highlights
 
@@ -17,7 +22,7 @@ Made by **Alwyn Abraham George** · 🌐 **https://alwiinkxv.github.io/lumenstag
 - 🎤 **Verse catcher**: hears the preacher and shows each verse read out (say *"next verse"* to move on)
 - 🖥️ **Audience, stage display and livestream** on as many screens as you have
 - 📱 **Phone remote** and **lyrics on the singers' phones**, with chords
-- 🎨 **Your own layouts, fonts and backgrounds**, plus a slide editor
+- 🎨 **Your own layouts, fonts and backgrounds**, plus a slide editor and new backgrounds built in
 
 ---
 
