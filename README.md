@@ -1,12 +1,12 @@
 # LumenStage Presentation
 
-**I made LumenStage to make church lyrics simple.** Putting songs and Bible verses on the screen shouldn't need training or expensive software, so this is free, works in Malayalam and English, and is ready the moment you install it.
+**I made Abiel to make church lyrics simple.** Putting songs and Bible verses on the screen shouldn't need training or expensive software, so this is free, works in Malayalam and English, and is ready the moment you install it.
 
-Made by **Alwyn Abraham George** · 🌐 **https://alwiinkxv.github.io/lumenstage/**
+Made by **Alwyn Abraham George** · 🌐 **https://alwiinkxv.github.io/abiel/**
 
 ![A Malayalam song on the church screen](img/song-on-screen.jpg)
 
-![The LumenStage window](img/app.jpg)
+![The Abiel window](img/app.jpg)
 
 ## ⬇️ Download
 
@@ -14,8 +14,8 @@ Everything is on the **[download page](https://github.com/alwiinkxv/lumenstage/r
 
 | | Download | Install |
 |---|---|---|
-| 🪟 **Windows** | `LumenStage-Presentation-<version>.zip` | Extract it, run the Setup. If Windows warns: **More info → Run anyway**. Updates install themselves. |
-| 🍎 **Mac** (Apple chip and Intel) | `LumenStage-Presentation-<version>-mac.dmg` | Open it, drag the app into **Applications**. First time: right-click the app → **Open** (newer Macs: **System Settings → Privacy & Security → Open Anyway**). macOS 13 or newer. |
+| 🪟 **Windows** | `Abiel-Presentation-Setup-<version>.exe` | Run it (or get the `.zip`, extract it, run the Setup). If Windows warns: **More info → Run anyway**. Updates install themselves. |
+| 🍎 **Mac** (Apple chip and Intel) | `Abiel-Presentation-<version>-mac.dmg` | Open it, drag the app into **Applications**. First time: right-click the app → **Open** (newer Macs: **System Settings → Privacy & Security → Open Anyway**). macOS 13 or newer. |
 
 ## ✨ Highlights
 
@@ -29,7 +29,7 @@ Everything is on the **[download page](https://github.com/alwiinkxv/lumenstage/r
 ---
 
 Please show only lyrics you are licensed to use (for example with a CCLI licence).
-Malayalam Bible: Sathyavedapusthakam 1910, © The Free Bible Foundation, CC BY-SA 4.0.
+Malayalam Bible: Sathyavedapusthakam 1910, © The Free Bible Foundation, CC BY-SA 4.0. New International Version® NIV® © 1973, 1978, 1984, 2011 by Biblica, Inc.®, used by permission, via YouVersion.
 
 <br><br>
 
