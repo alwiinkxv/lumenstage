@@ -35,4 +35,4 @@ Malayalam Bible: Sathyavedapusthakam 1910, © The Free Bible Foundation, CC BY-S
 
 <br><br>
 
-<sub>A&amp;A Designs</sub>
+<img src="img/aa.svg" alt="A&amp;A Designs" height="24">
